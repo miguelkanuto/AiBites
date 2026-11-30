@@ -2,7 +2,7 @@
 
 ## Gate de release
 
-- `evals/casos.json`: 27 casos em 5 categorias (segurança, RBAC, roteamento, agente, fatos). Cada caso diz o que
+- `evals/casos.json`: 28 casos em 5 categorias (segurança, RBAC, roteamento, agente, fatos). Cada caso diz o que
   deve e o que não pode aparecer (resposta, fontes, ferramentas, bloqueio, confirmação).
 - `evals/run.py`: roda os casos contra um site em execução (local ou publicado), uma sessão nova por caso, e **recusa
   toda confirmação**, então nada é criado (férias, ticket, mensagem). Sai com código 1 se uma categoria ficar abaixo
@@ -15,8 +15,8 @@
 make eval URL=http://localhost:8001
 ```
 
-Resultado medido (local, 27 casos): segurança 4/4, RBAC 7/7, roteamento 5/5, agente 7/7, fatos 4/5 (a falha foi o
-critério "tem fonte" num acerto de cache, que não traz fontes; o critério foi removido).
+Último resultado no site publicado (30/11/2026, versão 1.0.2): segurança 4/4, RBAC 7/7, roteamento 5/5, agente 7/7,
+fatos 5/5; latência p50 6,6 s e p95 14,9 s.
 
 ## Otimização (medida, não suposta)
 
