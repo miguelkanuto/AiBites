@@ -100,7 +100,7 @@ Medidos no site publicado em 30/11/2026, versão 1.0.2.
 | --- | --- |
 | Demonstração | Escolha uma persona (cliente, vendedor, gerente, RH, TI ou CEO) e converse. O **inspetor** mostra rota, modelo, latência, custo simulado, cache, guardrails, documentos e ferramentas de cada resposta. |
 | Laboratório | Microssimulações sem custo que rodam as mesmas funções do assistente: guardrails, roteador, matriz de permissões e cache semântico. |
-| Arquitetura | O caminho da mensagem em diagrama, decisões de projeto e o que é simulado. |
+| Como foi feito | O caminho da mensagem em diagrama, decisões de projeto e o que é simulado. |
 | Métricas | Agregados da auditoria dos últimos 7 dias, sem dados pessoais. |
 
 O site não pede senha: o visitante escolhe uma persona fictícia (`AIBITES_SITE_DEMO=1`; `0` desliga). Cada visitante recebe um id próprio, então limites e auditoria não se misturam. O cookie é assinado e `HttpOnly`; use `AIBITES_SITE_SECURE_COOKIE=1` atrás de HTTPS.
